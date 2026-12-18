@@ -1,70 +1,70 @@
 # Custom Ads Domains
 
 # > Xiaomi Ads
-- DOMAIN-SUFFIX,mi.com
-- DOMAIN-SUFFIX,mi.net
-- DOMAIN-SUFFIX,xiaomi.com
-- DOMAIN-SUFFIX,xiaomi.net
-- DOMAIN-SUFFIX,miui.com
-- DOMAIN-SUFFIX,stat.pandora.xiaomi.com
-- DOMAIN-SUFFIX,upgrade.mishop.pandora.xiaomi.com
-- DOMAIN-SUFFIX,logonext.tv.kuyun.com
-- DOMAIN-SUFFIX,config.kuyun.com
-- DOMAIN-SUFFIX,api.io.mi.com
-- DOMAIN-SUFFIX,mishop.pandora.xiaomi.com
-- DOMAIN-SUFFIX,dvb.pandora.xiaomi.com
-- DOMAIN-SUFFIX,api.ad.xiaomi.com
-- DOMAIN-SUFFIX,de.pandora.xiaomi.com
-- DOMAIN-SUFFIX,data.mistat.xiaomi.com
-- DOMAIN-SUFFIX,jellyfish.pandora.xiaomi.com
-- DOMAIN-SUFFIX,gallery.pandora.xiaomi.com
-- DOMAIN-SUFFIX,o2o.api.xiaomi.com
-- DOMAIN-SUFFIX,bss.pandora.xiaomi.com
-- DOMAIN-SUFFIX,gvod.AIseejapp.atianqi.com
-- DOMAIN-SUFFIX,ad.mi.com
-- DOMAIN-SUFFIX,ad.xiaomi.com
-- DOMAIN-SUFFIX,ad1.xiaomi.com
-- DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com
-- DOMAIN-SUFFIX,staging.ai.api.xiaomi.com
-- DOMAIN-SUFFIX,b.netcheck.gallery.pandora.xiaomi.com
-- DOMAIN-SUFFIX,tat.pandora.xiaomi.com
-- DOMAIN-SUFFIX,t7z.cupid.ptqy.gitv.tv
-- DOMAIN-SUFFIX,f1.market.xiaomi.com
-- DOMAIN-SUFFIX,f2.market.xiaomi.com
-- DOMAIN-SUFFIX,f3.market.xiaomi.com
-- DOMAIN-SUFFIX,f4.market.xiaomi.com
-- DOMAIN-SUFFIX,f5.market.xiaomi.com
-- DOMAIN-SUFFIX,ad.doubleclick.net
-- DOMAIN-SUFFIX,v.admaster.com.cn
-- DOMAIN-SUFFIX,f1.market.mi-img.com
-- DOMAIN-SUFFIX,f2.market.mi-img.com
-- DOMAIN-SUFFIX,f3.market.mi-img.com
-- DOMAIN-SUFFIX,f4.market.mi-img.com
-- DOMAIN-SUFFIX,f5.market.mi-img.com
-- DOMAIN-SUFFIX,new.api.ad.xiaomi.com
-- DOMAIN-SUFFIX,g.dtv.cn.miaozhan.com
-- DOMAIN-SUFFIX,starfish.pandora.xiaomi.com
-- DOMAIN-SUFFIX,alog.umeng.com
-- DOMAIN-SUFFIX,adv.sec.miui.com
-- DOMAIN-SUFFIX,test.ad.xiaomi.com
-- DOMAIN-SUFFIX,cdn.ad.xiaomi.com
-- DOMAIN-SUFFIX,e.ad.xiaomi.com
-- DOMAIN-SUFFIX,test.new.api.ad.xiaomi.com
-- DOMAIN-SUFFIX,ssp.ad.xiaomi.com
-- DOMAIN-SUFFIX,tvapi.kuyun.com
-- DOMAIN-SUFFIX,tv.aiseet.atianqi.com
-- DOMAIN-SUFFIX,vv.play.aiseet.atianqi.com
-- DOMAIN-SUFFIX,pandora.mi.com
-- DOMAIN-SUFFIX,assistant.pandora.xiaomi.com
-- DOMAIN-SUFFIX,tracking.miui.com
-- DOMAIN-SUFFIX,omgmta.play.aiseet.atianqi.com
-- DOMAIN-SUFFIX,misc.in.duokanbox.com
-- DOMAIN-SUFFIX,api.cupid.ptqy.gitv.tv
-- DOMAIN-SUFFIX,t1.a.market.xiaomi.com
-- DOMAIN-SUFFIX,t2.a.market.xiaomi.com
-- DOMAIN-SUFFIX,t3.a.market.xiaomi.com
-- DOMAIN-SUFFIX,t4.a.market.xiaomi.com
-- DOMAIN-SUFFIX,t5.a.market.xiaomi.com
-- DOMAIN-SUFFIX,79t2.admaster.com.cn
-- DOMAIN-SUFFIX,secure-chn.imrworldwide.com
-- DOMAIN-SUFFIX,alert.kuyun.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,mi.net
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,miui.com
+DOMAIN-SUFFIX,stat.pandora.xiaomi.com
+DOMAIN-SUFFIX,upgrade.mishop.pandora.xiaomi.com
+DOMAIN-SUFFIX,logonext.tv.kuyun.com
+DOMAIN-SUFFIX,config.kuyun.com
+DOMAIN-SUFFIX,api.io.mi.com
+DOMAIN-SUFFIX,mishop.pandora.xiaomi.com
+DOMAIN-SUFFIX,dvb.pandora.xiaomi.com
+DOMAIN-SUFFIX,api.ad.xiaomi.com
+DOMAIN-SUFFIX,de.pandora.xiaomi.com
+DOMAIN-SUFFIX,data.mistat.xiaomi.com
+DOMAIN-SUFFIX,jellyfish.pandora.xiaomi.com
+DOMAIN-SUFFIX,gallery.pandora.xiaomi.com
+DOMAIN-SUFFIX,o2o.api.xiaomi.com
+DOMAIN-SUFFIX,bss.pandora.xiaomi.com
+DOMAIN-SUFFIX,gvod.AIseejapp.atianqi.com
+DOMAIN-SUFFIX,ad.mi.com
+DOMAIN-SUFFIX,ad.xiaomi.com
+DOMAIN-SUFFIX,ad1.xiaomi.com
+DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com
+DOMAIN-SUFFIX,staging.ai.api.xiaomi.com
+DOMAIN-SUFFIX,b.netcheck.gallery.pandora.xiaomi.com
+DOMAIN-SUFFIX,tat.pandora.xiaomi.com
+DOMAIN-SUFFIX,t7z.cupid.ptqy.gitv.tv
+DOMAIN-SUFFIX,f1.market.xiaomi.com
+DOMAIN-SUFFIX,f2.market.xiaomi.com
+DOMAIN-SUFFIX,f3.market.xiaomi.com
+DOMAIN-SUFFIX,f4.market.xiaomi.com
+DOMAIN-SUFFIX,f5.market.xiaomi.com
+DOMAIN-SUFFIX,ad.doubleclick.net
+DOMAIN-SUFFIX,v.admaster.com.cn
+DOMAIN-SUFFIX,f1.market.mi-img.com
+DOMAIN-SUFFIX,f2.market.mi-img.com
+DOMAIN-SUFFIX,f3.market.mi-img.com
+DOMAIN-SUFFIX,f4.market.mi-img.com
+DOMAIN-SUFFIX,f5.market.mi-img.com
+DOMAIN-SUFFIX,new.api.ad.xiaomi.com
+DOMAIN-SUFFIX,g.dtv.cn.miaozhan.com
+DOMAIN-SUFFIX,starfish.pandora.xiaomi.com
+DOMAIN-SUFFIX,alog.umeng.com
+DOMAIN-SUFFIX,adv.sec.miui.com
+DOMAIN-SUFFIX,test.ad.xiaomi.com
+DOMAIN-SUFFIX,cdn.ad.xiaomi.com
+DOMAIN-SUFFIX,e.ad.xiaomi.com
+DOMAIN-SUFFIX,test.new.api.ad.xiaomi.com
+DOMAIN-SUFFIX,ssp.ad.xiaomi.com
+DOMAIN-SUFFIX,tvapi.kuyun.com
+DOMAIN-SUFFIX,tv.aiseet.atianqi.com
+DOMAIN-SUFFIX,vv.play.aiseet.atianqi.com
+DOMAIN-SUFFIX,pandora.mi.com
+DOMAIN-SUFFIX,assistant.pandora.xiaomi.com
+DOMAIN-SUFFIX,tracking.miui.com
+DOMAIN-SUFFIX,omgmta.play.aiseet.atianqi.com
+DOMAIN-SUFFIX,misc.in.duokanbox.com
+DOMAIN-SUFFIX,api.cupid.ptqy.gitv.tv
+DOMAIN-SUFFIX,t1.a.market.xiaomi.com
+DOMAIN-SUFFIX,t2.a.market.xiaomi.com
+DOMAIN-SUFFIX,t3.a.market.xiaomi.com
+DOMAIN-SUFFIX,t4.a.market.xiaomi.com
+DOMAIN-SUFFIX,t5.a.market.xiaomi.com
+DOMAIN-SUFFIX,79t2.admaster.com.cn
+DOMAIN-SUFFIX,secure-chn.imrworldwide.com
+DOMAIN-SUFFIX,alert.kuyun.com
